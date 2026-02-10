@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>AI Water Usage Advisor</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>AI-Based Smart Water Usage Advisor</h1>
+
+  <label>Household Size:</label>
+  <input id="size" type="number" placeholder="Enter number of people">
+
+  <label>Daily Water Usage (liters):</label>
+  <input id="usage" type="number" placeholder="Enter liters per day">
+
+  <label>Activities:</label>
+  <input id="activities" type="text" placeholder="e.g., shower, washing machine">
+
+  <button onclick="analyze()">Analyze</button>
+
+  <div id="output"></div>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
