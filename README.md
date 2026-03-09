@@ -7,7 +7,7 @@ The AI Water Usage Advisor aims to promote water conservation by offering intell
 • Key Features
 User input for water usage data
 Analysis of consumption patterns
-Intelligent suggestions to reduce water wastage
+Some recommended suggestions to reduce water wastage
 
 • Tech Stack
 Language: Python 
@@ -36,3 +36,4 @@ python app.py
 
 • Author
 K Sibasish Subudhi
+
